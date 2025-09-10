@@ -68,7 +68,3 @@ Locate the version to be named and click the three-dot menu icon to select *‘N
 Type in the name of the document and press *enter* on your keyboard.
 
 <img width="268" height="386" alt="Screenshot 2025-09-03 2 45 21 PM" src="https://github.com/user-attachments/assets/defa25ad-3aea-4748-844c-8ff3ec5f30a4" />
-
-## Summary
-
-Version history in Google docs is useful for tracking the edits made to a document over time, and allows you to retrieve, restore and rename them as needed.
